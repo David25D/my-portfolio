@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header section: introduces the site owner and main tagline -->
+    <header>
+        <h1>Bimduri David</h1>
+        <p>Creative Designer & Front-End Developer</p>
+    </header>
+
+    <!-- Navigation: links to each section within the same page -->
+    <nav aria-label="Main navigation">
+        <input class="menu-toggle" type="checkbox" id="menu-toggle">
+        <label class="menu-toggle-label" for="menu-toggle">
+            <span class="menu-toggle-icon" aria-hidden="true"></span>
+            <span>Menu</span>
+        </label>
+        <ul id="main-menu">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- About Me section: shares personal background and interests -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm Alex Morgan, a passionate designer and developer who enjoys building thoughtful digital experiences that are both visually appealing and easy to use. I love combining creativity with problem-solving to craft websites, interfaces, and brand experiences that leave a lasting impression.</p>
+            <p>My background includes design thinking, front-end development, and collaborative project work across marketing, storytelling, and product development. I am constantly learning and exploring new ideas, tools, and technologies that help me improve the quality and impact of my work.</p>
+            <p>When I'm not building projects, I enjoy photography, reading design blogs, and spending time outdoors. I value clean design, simple communication, and creating experiences that make people feel inspired and informed.</p>
+        </section>
+
+        <!-- Skills section: highlights key competencies in a list -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Responsive Web Design</li>
+                <li>UI/UX Design</li>
+                <li>Wireframing</li>
+                <li>Content Strategy</li>
+                <li>Brand Design</li>
+                <li>Project Collaboration</li>
+            </ul>
+        </section>
+
+        <!-- Projects section: showcases three sample portfolio pieces -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>City Guide Website</h3>
+                <p>A responsive travel and city information website designed to help visitors discover local culture, landmarks, and events in a clean and engaging way.</p>
+                <a href="https://example.com/city-guide" target="_blank" rel="noopener noreferrer">View Project</a>
+            </article>
+
+            <article>
+                <h3>Portfolio Redesign</h3>
+                <p>A personal brand refresh focused on simplifying layouts, improving readability, and highlighting the strongest work in a more professional presentation.</p>
+                <a href="https://example.com/portfolio-redesign" target="_blank" rel="noopener noreferrer">View Project</a>
+            </article>
+
+            <article>
+                <h3>Small Business Landing Page</h3>
+                <p>A conversion-focused landing page created for a local business, featuring clear messaging, service highlights, and a simple call-to-action.</p>
+                <a href="https://example.com/business-landing-page" target="_blank" rel="noopener noreferrer">View Project</a>
+            </article>
+        </section>
+
+        <!-- Experience section: includes an image and a table for education/work history -->
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="A team of professionals collaborating around a table during a project meeting" width="500" height="300">
+
+            <div class="table-wrapper">
+                <table>
+                    <caption>Education &amp; Work History</caption>
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Role</th>
+                            <th>USTED / Company</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2026</td>
+                            <td>Front-End Developer</td>
+                            <td>Northstar Studio</td>
+                        </tr>
+                        <tr>
+                            <td>2026</td>
+                            <td>Visual Designer</td>
+                            <td>Blue Harbor Agency</td>
+                        </tr>
+                        <tr>
+                            <td>2018</td>
+                            <td>BSc. ITE</td>
+                            <td>USTED University</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Contact section: collects a visitor's name, email, and message -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="mailto:bimduri@gmail.com" method="post">
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+                </p>
+                <p>
+                    <button type="submit">Send Message</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer: simple closing information -->
+    <footer>
+        <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+    </footer>
+</body>
+</html>
